@@ -1,13 +1,13 @@
 <img width="1645" height="866" alt="image" src="https://github.com/user-attachments/assets/68613c8c-6721-4eba-9028-c31044e15704" />
 
-# 🏗️ High-Level Architecture
+# High-Level Architecture
 
 The **Mezon Mainnet** architecture is designed as a distributed, modular **Layer-1 blockchain network** with built-in peer discovery, consensus, and data indexing subsystems.  
 It consists of multiple validator nodes, a **bootnode** for peer discovery, and a separate **read-only explorer/indexer system** for analytics and public API access.
 
 ---
 
-## 🧩 Core Components Overview
+## Core Components Overview
 
 ### **1. Bootnode**
 
@@ -89,7 +89,7 @@ Node API (gRPC) → Orchestrator → PostgreSQL DB → Explorer / Indexer APIs
 
 ---
 
-## 🌐 Network Topology Summary
+## Network Topology Summary
 
 - All validator nodes interconnect through a full-mesh **P2P network**.  
 - The **bootnode** assists with peer discovery but does not validate blocks.  
