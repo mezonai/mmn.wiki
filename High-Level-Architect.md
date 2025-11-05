@@ -63,25 +63,6 @@ It provides **public APIs and data analytics** for the blockchain explorer and t
 
 **Flow:**
 
-
-The **P2P layer** interconnects all validators and synchronizes consensus activities in real time.
-
----
-
-### **3. Explorer & Indexer System**
-
-This subsystem is **read-only** and isolated from the validator nodes.  
-It provides **public APIs and data analytics** for the blockchain explorer and third-party integrations.
-
-| Component | Role |
-|------------|------|
-| **Orchestrator** | Continuously syncs blockchain data from validator nodes via gRPC and writes to the PostgreSQL database. |
-| **PostgreSQL Database** | Stores structured blockchain data such as blocks, transactions, and account states. |
-| **Explorer API** | Provides public read-only REST/gRPC endpoints for web explorers and dashboards. |
-| **Indexer API** | Serves analytical and query-optimized access for developers and monitoring tools. |
-
-**Flow:**
-
 ```
 Node API (gRPC) → Orchestrator → PostgreSQL DB → Explorer / Indexer APIs
 ```
